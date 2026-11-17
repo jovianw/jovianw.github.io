@@ -315,7 +315,7 @@
                     "color": "#353839"
                 }
             ],
-            "description": "Built a time series forecasting model to predict daily product-level sales across 56 stores using multivariate data from a Kaggle competition. Merged and cleaned disparate datasets, imputing missing values via LOESS. Engineered temporal and categorical features to capture weekly seasonality and promotion effects. Explored scalable modeling across store-product pairs and evaluated extensions like PCA and RNNs.",
+            "description": "Built and compared eight models, two regressions and six LSTM networks, to forecast 15 days of daily sales for Corporación Favorita, a large Ecuadorian grocery retailer, from more than four years of multivariate data in a Kaggle competition. Imputed missing oil prices with locally weighted linear regression and engineered holiday, promotion, and weekly and annual seasonality features. The best model, a multivariate LSTM with an auxiliary holiday input, reached a test RMSLE of 0.115 and beat every regression baseline.",
             "link": {
                 "text": "Paper",
                 "url": "https://github.com/jovianw/papers/blob/main/Store%20Sales%20Forecasting/Store_Sales_Forecasting_Final_Paper.pdf"
