@@ -1,5 +1,5 @@
 {
-    "headline": "Software Engineer @ GEICO Tech",
+    "headline": "Software Engineer, MEng CS @ Cornell Tech",
     "about": "👋 Hi! I'm a software engineer with key experience in data infrastructure, machine learning, and site reliability. I'm currently in New York pursuing a Master of Engineering in Computer Science at Cornell Tech, graduating May 2027. I previously graduated from Vanderbilt University cum laude with degrees in computer science and economics, combining technical depth with analytical problem-solving. I'm an avid snowboarder, a v4 climber, a casual tennis player, and a sci-fi geek.",
     "email": "jlw457@cornell.edu",
     "socials": [
@@ -66,6 +66,34 @@
             }
         },
         {
+            "image": "health101.webp",
+            "title": "Health101",
+            "year": "2026",
+            "chips": [
+                {
+                    "label": "PERSONAL",
+                    "color": "#CC5E13"
+                },
+                {
+                    "label": "CORNELL TECH",
+                    "color": "#B31B1B"
+                },
+                {
+                    "label": "AI/ML",
+                    "color": "#353839"
+                },
+                {
+                    "label": "PRODUCT",
+                    "color": "#353839"
+                }
+            ],
+            "description": "Ran product discovery with two classmates in Cornell Tech's Product Studio, from an open question about the hospital experience to a working demo. We interviewed 19 people, from doctors and nurses to patients and health IT engineers, narrowed dozens of ideas to three, and chose to help international students understand US health insurance. We then ranked 20 hypotheses by risk and ran three experiments with preset success thresholds on feasibility, willingness to pay, and learning (6.9 vs 3.9 out of 10 against official materials). I built the course and AI assistant. The buyer case was too weak, so we chose not to pursue it.",
+            "link": {
+                "text": "Slides",
+                "url": "/Health101_Final_Presentation.pdf"
+            }
+        },
+        {
             "image": "fram.webp",
             "title": "Fram Analytics",
             "year": "2026",
@@ -108,7 +136,7 @@
         {
             "image": "gtechbanner.webp",
             "title": "Software Engineer, GEICO Tech",
-            "year": "2024-Present",
+            "year": "2024-2026",
             "chips": [
                 {
                     "label": "PROFESSIONAL",
@@ -119,7 +147,7 @@
                     "color": "#0050FF"
                 }
             ],
-            "description": "Re-architecting large distributed observability pipelines, absorbing spikes, eliminating critical log losses, accelerating query performance, and enabling advanced analytics. Led a major migration of telemetry data from a third-party analytics tool to an in-house observability platform using Grafana’s LGTM stack, saving $12M annually. Designed lakehouse data models and pipelines for high-volume multi-tenant data."
+            "description": "Re-architected large distributed observability pipelines to absorb spikes, eliminate critical log losses, accelerate query performance, and enable advanced analytics. Built the core of the migration system that moved all dashboards, alerts, and reports from Splunk to an in-house platform on Grafana’s LGTM stack, on a team of five engineers, saving $12M annually. Designed lakehouse data models and pipelines for high-volume multi-tenant data."
         },
         {
             "image": "vanderbilt.webp",
